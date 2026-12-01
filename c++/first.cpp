@@ -1,9 +1,12 @@
 #include <iostream>
+using namespace std;
 
 int main(){
-    int a = 5;
-    std::string name ="danar";
-    std::cout << name; ;
-    
+   cout << "*   *" << endl;
+    cout << " \\ /" << endl;
+    cout << "  X" << endl;
+    cout << " / \\" << endl;
+    cout << "*   *" << endl;
+
     return 0;
-} 
+}
